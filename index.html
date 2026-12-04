@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Low Poly Island</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:,">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <h1>My Dream Island</h1>
+  <p class="hint">Drag to rotate • Scroll to zoom</p>
+  <button id="soundBtn">🔊 Sound: OFF</button>
+  <button id="aboutBtn">ℹ️ About Project</button>
+
+  <div id="welcomeScreen">
+    <div class="welcome-content">
+      <h1>🌴 MY 3D WORLD</h1>
+      <p>Discover a beautiful little island</p>
+      <button id="startBtn">START EXPERIENCE</button>
+      <div class="welcome-footer">
+        Created with Three.js
+      </div>
+    </div>
+  </div>
+
+  <div id="infoBox">
+    <button id="closeInfo">✕</button>
+    <h2 id="infoTitle">Island</h2>
+    <p id="infoText">Explore the island!</p>
+  </div>
+
+  <div id="aboutBox">
+    <button id="closeAbout">✕</button>
+    <h2>About My 3D World</h2>
+    <p>A beautiful interactive island created with Three.js.</p>
+
+    <h3>Features</h3>
+    <ul>
+      <li>Interactive 3D environment</li>
+      <li>Day and night mode</li>
+      <li>Moving birds and butterflies</li>
+      <li>Animated boat and waterfall</li>
+      <li>Ocean sound effects</li>
+      <li>Interactive objects</li>
+    </ul>
+
+    <h3>Technologies</h3>
+    <p>HTML, CSS, JavaScript and Three.js</p>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
